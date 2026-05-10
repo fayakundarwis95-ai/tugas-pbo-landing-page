@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ijen Plateau — Where Earth Breathes Blue</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="nav-logo">⬡</span>
+      <span class="nav-name">IJEN</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#attractions">Attractions</a></li>
+      <li><a href="#visit">Plan Your Visit</a></li>
+    </ul>
+    <a href="#visit" class="nav-cta">Book a Trip</a>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="images/kawah-ijen-volcano.jpg" alt="Kawah Ijen" class="hero-img" id="heroImg" />
+      <div class="hero-overlay"></div>
+      <div class="hero-gradient"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">East Java, Indonesia</p>
+      <h1 class="hero-title">
+        <span class="hero-line" data-delay="0">Where</span>
+        <span class="hero-line hero-italic" data-delay="100">Earth</span>
+        <span class="hero-line" data-delay="200">Breathes Blue</span>
+      </h1>
+      <p class="hero-subtitle">Discover the mystical turquoise crater, sulfuric blue flames, and volcanic wilderness of Kawah Ijen — one of Earth's most extraordinary natural wonders.</p>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-primary">Explore Now</a>
+        <a href="#gallery" class="btn btn-ghost">View Gallery</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll to Explore</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <span class="stat-num">2,386</span>
+        <span class="stat-label">Meters Elevation</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">36°</span>
+        <span class="stat-label">Crater Acidity pH</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <span class="stat-num">1 km²</span>
+        <span class="stat-label">Crater Lake Area</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <span class="section-tag">About Ijen</span>
+          <h2 class="section-title">A Volcano Unlike Any Other</h2>
+          <p class="about-lead">Kawah Ijen is an active stratovolcano in the Banyuwangi Regency of East Java, cradling the world's largest highly acidic crater lake — its waters shimmering in an otherworldly turquoise hue.</p>
+          <p class="about-body">The volcano is most famous for its mesmerizing blue fire phenomenon — a rare spectacle visible only in the darkness of pre-dawn, where sulfuric gases ignite upon contact with air, casting an electric blue glow across the crater walls.</p>
+          <div class="about-features">
+            <div class="feature-pill">🌋 Active Volcano</div>
+            <div class="feature-pill">🔵 Blue Fire Phenomenon</div>
+            <div class="feature-pill">⛏️ Sulfur Mining Heritage</div>
+            <div class="feature-pill">🦅 Rich Biodiversity</div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-img-wrap">
+            <img src="images/kawa-ijen-indonesia.jpg" alt="Kawa Ijen turquoise lake" class="about-img" />
+            <div class="about-img-accent"></div>
+          </div>
+          <div class="about-card">
+            <span class="about-card-icon">🏆</span>
+            <p class="about-card-text">Listed among the <strong>Top 10 Most Spectacular Natural Wonders</strong> of Southeast Asia</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Visual Journey</span>
+        <h2 class="section-title">Through the Lens of Ijen</h2>
+        <p class="section-sub">Every frame tells a story of fire, water, and ancient earth.</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--large" data-caption="Kawah Ijen Crater Lake — The world's most acidic lake at pH ~0.5">
+          <img src="images/kawah-ijen-volcano.jpg" alt="Kawah Ijen volcano crater" />
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Kawah Ijen Crater Lake</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-caption="The turquoise waters of Kawa Ijen, Indonesia">
+          <img src="images/kawa-ijen-indonesia.jpg" alt="Kawa Ijen Indonesia" />
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Turquoise Crater Waters</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-caption="Kaldera Gunung Raung — The massive caldera of Mount Raung">
+          <img src="images/kaldera-gunung-raung.jpg" alt="Kaldera Gunung Raung" />
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Kaldera Gunung Raung</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-caption="Air Terjun Kalipait — A cascading waterfall fed by acidic volcanic springs">
+          <img src="images/air-terjun-kalipait.jpg" alt="Air Terjun Kalipait" />
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Air Terjun Kalipait</p>
+          </div>
+        </div>
+        <div class="gallery-item" data-caption="The lush volcanic highland landscape surrounding Ijen Plateau">
+          <img src="images/download.jpg" alt="Ijen highland landscape" />
+          <div class="gallery-overlay">
+            <p class="gallery-caption">Ijen Plateau Highland</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+      <button class="lightbox-prev" id="lightboxPrev">‹</button>
+      <button class="lightbox-next" id="lightboxNext">›</button>
+      <div class="lightbox-img-wrap">
+        <img src="" alt="" id="lightboxImg" />
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ATTRACTIONS ===== -->
+  <section class="attractions section" id="attractions">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Must-See Spots</span>
+        <h2 class="section-title">Wonders of the Ijen Plateau</h2>
+        <p class="section-sub">From electric blue flames to thundering waterfalls — every corner of Ijen holds a new revelation.</p>
+      </div>
+      <div class="attractions-grid">
+
+        <div class="attraction-card">
+          <div class="attraction-img-wrap">
+            <img src="images/kawah-ijen-volcano.jpg" alt="Kawah Ijen" />
+            <span class="attraction-badge">Iconic</span>
+          </div>
+          <div class="attraction-body">
+            <span class="attraction-category">🌊 Crater Lake</span>
+            <h3 class="attraction-title">Kawah Ijen</h3>
+            <p class="attraction-desc">The turquoise crater lake sits at 2,148 m elevation. At dawn, witness the legendary blue sulfuric fire — one of only two places on Earth where this phenomenon occurs.</p>
+            <div class="attraction-meta">
+              <span>⏱ 3–4 hrs hike</span>
+              <span>📍 Banyuwangi</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="attraction-card">
+          <div class="attraction-img-wrap">
+            <img src="images/air-terjun-kalipait.jpg" alt="Air Terjun Kalipait" />
+            <span class="attraction-badge">Hidden Gem</span>
+          </div>
+          <div class="attraction-body">
+            <span class="attraction-category">💧 Waterfall</span>
+            <h3 class="attraction-title">Air Terjun Kalipait</h3>
+            <p class="attraction-desc">A striking waterfall fed by the acidic river flowing from the crater. Its milky white waters and dramatic cliffside setting make it one of East Java's most photogenic spots.</p>
+            <div class="attraction-meta">
+              <span>⏱ 30 min drive</span>
+              <span>📍 Sempol, Bondowoso</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="attraction-card">
+          <div class="attraction-img-wrap">
+            <img src="images/kaldera-gunung-raung.jpg" alt="Kaldera Gunung Raung" />
+            <span class="attraction-badge">Adventurous</span>
+          </div>
+          <div class="attraction-body">
+            <span class="attraction-category">🌋 Caldera</span>
+            <h3 class="attraction-title">Kaldera Gunung Raung</h3>
+            <p class="attraction-desc">The enormous caldera of Mount Raung offers sweeping panoramas of the Ijen Plateau and surrounding highlands — a paradise for trekkers and landscape photographers.</p>
+            <div class="attraction-meta">
+              <span>⏱ Full-day trek</span>
+              <span>📍 Jember / Bondowoso</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="attraction-card">
+          <div class="attraction-img-wrap">
+            <img src="images/kawa-ijen-indonesia.jpg" alt="Ijen Plateau" />
+            <span class="attraction-badge">Scenic</span>
+          </div>
+          <div class="attraction-body">
+            <span class="attraction-category">🏔️ Plateau</span>
+            <h3 class="attraction-title">Ijen Plateau Highland</h3>
+            <p class="attraction-desc">Vast coffee and rubber plantations stretch across the cool highland plateau, offering serene walks through misty forests and breathtaking views of the volcanic landscape below.</p>
+            <div class="attraction-meta">
+              <span>⏱ Half-day</span>
+              <span>📍 Banyuwangi Regency</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE BANNER ===== -->
+  <section class="experience-banner">
+    <div class="exp-bg">
+      <img src="images/download.jpg" alt="Ijen landscape" />
+      <div class="exp-overlay"></div>
+    </div>
+    <div class="exp-content container">
+      <h2 class="exp-title">The Blue Fire <em>Awaits</em></h2>
+      <p class="exp-sub">One of Earth's rarest natural phenomena — visible only between midnight and sunrise, when sulfuric flames burn electric blue against the darkness of the volcano.</p>
+      <a href="#visit" class="btn btn-white">Plan Your Night Trek</a>
+    </div>
+  </section>
+
+  <!-- ===== PLAN YOUR VISIT ===== -->
+  <section class="visit section" id="visit">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Practical Info</span>
+        <h2 class="section-title">Plan Your Visit</h2>
+        <p class="section-sub">Everything you need to know to experience the magic of Ijen safely and fully.</p>
+      </div>
+      <div class="visit-grid">
+
+        <div class="visit-card">
+          <div class="visit-icon">🗓️</div>
+          <h3>Best Time to Visit</h3>
+          <p>The dry season (April–October) offers the clearest views and safest hiking conditions. Blue fire is visible year-round but best seen June–August when nights are crisp and clear.</p>
+        </div>
+
+        <div class="visit-card">
+          <div class="visit-icon">🥾</div>
+          <h3>How to Get There</h3>
+          <p>Fly into Banyuwangi Airport (BWX) or Surabaya (SUB). From Banyuwangi city, it's a 1.5-hour drive to Paltuding base camp, where the crater hike begins.</p>
+        </div>
+
+        <div class="visit-card">
+          <div class="visit-icon">⛑️</div>
+          <h3>Safety Tips</h3>
+          <p>Always carry a gas mask (available for rent at Paltuding). Wear sturdy boots, bring warm layers — crater rim temperatures drop to 5–10°C at night.</p>
+        </div>
+
+        <div class="visit-card">
+          <div class="visit-icon">🕐</div>
+          <h3>Blue Fire Schedule</h3>
+          <p>Begin your hike at midnight from Paltuding. The 3 km ascent takes 1.5–2 hours. Blue flames are most vivid between 2–4 AM. Descend before 7 AM to avoid crowds.</p>
+        </div>
+
+        <div class="visit-card">
+          <div class="visit-icon">🏨</div>
+          <h3>Where to Stay</h3>
+          <p>Stay in Banyuwangi town for easy access to services, or book at Arabica Ijen Resort or Catimor Lodge near the plateau for an immersive highland experience.</p>
+        </div>
+
+        <div class="visit-card">
+          <div class="visit-icon">🎟️</div>
+          <h3>Entrance Fees</h3>
+          <p>Weekdays: IDR 5,000 (domestic) / IDR 150,000 (foreign). Weekends & holidays: IDR 7,500 / IDR 225,000. Gas mask rental: IDR 15,000–25,000 at the gate.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT / CTA ===== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>Ready to Witness the Blue Fire?</h2>
+          <p>Connect with our local guides for a safe, unforgettable journey to the heart of Ijen.</p>
+        </div>
+        <div class="cta-form">
+          <input type="text" placeholder="Your Name" class="cta-input" id="ctaName" />
+          <input type="email" placeholder="Email Address" class="cta-input" id="ctaEmail" />
+          <select class="cta-input cta-select" id="ctaTour">
+            <option value="" disabled selected>Select Tour Type</option>
+            <option>Blue Fire Night Trek</option>
+            <option>Sunrise Crater Hike</option>
+            <option>Full-Day Ijen Plateau</option>
+            <option>Multi-Day Volcanic Tour</option>
+          </select>
+          <button class="btn btn-primary cta-btn" id="ctaSubmit">Send Inquiry</button>
+          <p class="cta-note" id="ctaMsg"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="nav-logo">⬡</span>
+          <span class="nav-name">IJEN</span>
+          <p>Discover the volcanic wonder of East Java — where nature burns blue and the earth breathes smoke.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#about">About Ijen</a></li>
+            <li><a href="#gallery">Photo Gallery</a></li>
+            <li><a href="#attractions">Attractions</a></li>
+            <li><a href="#visit">Plan Your Visit</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul>
+            <li>📍 Banyuwangi, East Java</li>
+            <li>📞 +62 812-3456-7890</li>
+            <li>✉ hello@ijen-plateau.id</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Follow the Journey</h4>
+          <div class="footer-social">
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">YouTube</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Ijen Plateau Tourism. All rights reserved.</p>
+        <p>Crafted with love for East Java's natural heritage.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
